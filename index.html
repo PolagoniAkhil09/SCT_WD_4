@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO-DO LIST</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1 class="title">📝 TO-DO LIST</h1>
+
+        <!-- LIST SELECTOR -->
+        <div class="list-box">
+            <select id="listSelect" onchange="switchList()">
+                <option value="Default">Default</option>
+            </select>
+            <button class="new-list-btn" onclick="createNewList()">+ New List</button>
+        </div>
+
+        <!-- INPUT AREA -->
+        <div class="input-box">
+            <input type="text" id="taskInput" placeholder="Enter task...">
+            <input type="datetime-local" id="taskDate">
+            <button onclick="addTask()">Add</button>
+        </div>
+
+        <!-- TASKS -->
+        <ul id="taskList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
